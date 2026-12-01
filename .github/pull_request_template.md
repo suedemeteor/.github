@@ -32,12 +32,13 @@ updated. -->
 
 <!-- Every UI or visual change: a page or screen, and any asset a person looks
 at (art, a generated image, a render, an icon, a sprite). For a page,
-screenshots or a short recording of each affected state at the sizes you
+screenshots of each affected state at the sizes you
 reviewed (mobile 390x844, tablet 768x1024, laptop 1280x800, desktop
-1440x900). For an asset, its images at full size, at the size it is shown,
+1440x900). For anything that animates, transitions, plays or shows a
+changing number, a video. For an asset, its images at full size, at the size it is shown,
 and next to what it sits with. Upload them with node scripts/pr-proof.mjs
 (GitHub attachments, or the private pr-assets repository); never commit
-screenshots to this repository. An asset the change
+screenshots or videos of the proof to this repository. An asset the change
 adds is committed as itself. -->
 
 ## Database changes (only if this PR changes the schema or data)
